@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "IBJA (ex-GST)",
   "unit": {
     "gold": "INR per 10g",
@@ -14,9 +14,9 @@
   "silver999Am": 147850,
   "silver999Pm": 147825,
   "usdInr": 93.6271,
-  "spotXauUsd": 3555.71,
+  "spotXauUsd": 3555.3,
   "spotXagUsd": 40.49,
-  "goldBasis": 1.157,
+  "goldBasis": 1.1572,
   "silverBasis": 1.2129,
-  "updatedAt": "2027-01-01T15:47:59.000Z"
+  "updatedAt": "2027-01-01T19:45:53.772Z"
 }
